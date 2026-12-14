@@ -9,7 +9,7 @@
 <img src="hd-stack.svg" width="100%" alt="technology stack" />
 
 <p align="center">
-    <samp>Bootstrap · CSS · Figma · GitHub · HTML · JavaScript · jQuery · MySQL · Photoshop · PHP · React · React Native · Styled Components · Adobe XD</samp>
+    <samp>Bootstrap · CSS · Figma · GitHub · HTML · JavaScript · jQuery · MySQL · Photoshop · PHP · React · React Native · Styled Components · Tailwind · Adobe XD</samp>
 </p>
 
 <img src="hd-connect.svg" width="100%" alt="connect" />
